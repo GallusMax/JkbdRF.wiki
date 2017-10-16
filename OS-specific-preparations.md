@@ -16,5 +16,4 @@ Using older kernels is possible with an appropriate modprobe.conf extension defi
 (I have forgotten that, as it just works)
 
 ### DOS aka Windows
-Bundled with the Reader comes the installation (CD). First you will have to install the serial "driver" and after that the Tagsys "driver". So two installations later the Reader may shine up in the Hardware Galley as COMx. Beware: after the next boot it may be COMy 
-that will be connected 
+Bundled with the Reader comes the installation (CD). First you will have to install the serial "driver" and after that the Tagsys "driver". So two installations later the Reader may shine up in the Hardware Galley as COMx. Beware: after the next boot it may be COMy..
