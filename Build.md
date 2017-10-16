@@ -7,3 +7,6 @@ Tested with rxtx 2.2pre2.
 
 ### Tagsys Java SDK
 The Tagsys reader comes with Java packages below com.tagsys. The com.tagsys.jar goes as a library in the build part. The doc may be included from the .zip file. The version used here is 1.5
+
+### Feig Java SDK
+to be included
