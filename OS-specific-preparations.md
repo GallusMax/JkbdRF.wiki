@@ -16,16 +16,16 @@ Using older kernels is possible with an appropriate modprobe.conf extension defi
 http://www.ftdichip.com/Drivers/VCP.htm has the necessary drivers to enable the USB2serial connection.
 
 
-#### librxtxSerial
+### librxtxSerial
 
 More than that you will need to copy a valid librxtxSerial.jnilib into your path, e.g. to /Library/Java/Extensions
 A "file librxtxSerial.jnilib" should then read as follows - and should include your machine's architecture:
 
-/Library/Java/Extensions/librxtxSerial.jnilib: Mach-O universal binary with 4 architectures
-/Library/Java/Extensions/librxtxSerial.jnilib (for architecture x86_64):        Mach-O 64-bit bundle x86_64
-/Library/Java/Extensions/librxtxSerial.jnilib (for architecture i386):  Mach-O bundle i386
-/Library/Java/Extensions/librxtxSerial.jnilib (for architecture ppc7400):       Mach-O bundle ppc
-/Library/Java/Extensions/librxtxSerial.jnilib (for architecture ppc64): Mach-O 64-bit bundle ppc64
+    /Library/Java/Extensions/librxtxSerial.jnilib: Mach-O universal binary with 4 architectures
+    /Library/Java/Extensions/librxtxSerial.jnilib (for architecture x86_64):        Mach-O 64-bit bundle x86_64
+    /Library/Java/Extensions/librxtxSerial.jnilib (for architecture i386):  Mach-O bundle i386
+    /Library/Java/Extensions/librxtxSerial.jnilib (for architecture ppc7400):       Mach-O bundle ppc
+    /Library/Java/Extensions/librxtxSerial.jnilib (for architecture ppc64): Mach-O 64-bit bundle ppc64
 
 Look for a working librxtySerial.jnilib at:
 http://blog.iharder.net/2009/08/18/rxtx-java-6-and-librxtxserial-jnilib-on-intel-mac-os-x/
