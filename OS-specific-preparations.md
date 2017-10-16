@@ -5,7 +5,8 @@ In order to connect the USB it has to be recognized as USB serial by the OS.
 ### Linux 
 Since 2016 the kernel accepts the Tagsys devices as serial devices. The device appears as /dev/ttyUSBn on attaching.
 
-Using older kernels is possible with an appropriate modprobe.conf extension. 
+Using older kernels is possible with an appropriate modprobe.conf extension defining 0x403/0xf0e9 as serial device:
+
     # file /etc/modprobe.d/tagsys.conf
     #options ftdi_sio vendor=0x403 product=0xf0e9 debug
     options ftdi_sio vendor=0x403 product=0xf0e9
